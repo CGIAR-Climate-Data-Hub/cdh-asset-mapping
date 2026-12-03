@@ -1,3 +1,15 @@
+Licensing scope
+
+The report and project documentation are licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+The MIT licence below applies to the software code. Underlying centre submissions
+and third-party datasets retain their own rights and access conditions, as noted
+below. This notice does not relicense those data.
+
+---
+
 MIT License
 
 Copyright (c) 2026 CGIAR
@@ -26,3 +38,4 @@ Note on data: The pipeline code in src/ is released under the MIT License above.
 The submission data in data/submissions/ is owned by the respective CGIAR centres
 and subject to their individual data policies. data/normalized/assets.json is a
 derived product; its use is subject to the same centre-level constraints.
+
